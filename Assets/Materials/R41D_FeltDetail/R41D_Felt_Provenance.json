@@ -1,6 +1,50 @@
 {
-  "Color": {"source":"Fabric024_Color_4096.jpg","crop":[64,64,928,928],"output":"Assets/Materials/R41D_FeltDetail/Fabric024_R41D_ContinuousWorsted_Color_1024.jpg","seam_mean_abs_x":0.362,"seam_mean_abs_y":0.163},
-  "NormalGL": {"source":"Fabric024_NormalGL_4096.jpg","crop":[64,64,928,928],"output":"Assets/Materials/R41D_FeltDetail/Fabric024_R41D_ContinuousWorsted_NormalGL_1024.png","seam_mean_abs_x":0.028,"seam_mean_abs_y":0.028},
-  "Roughness": {"source":"Fabric024_Roughness_4096.jpg","crop":[64,64,928,928],"output":"Assets/Materials/R41D_FeltDetail/Fabric024_R41D_ContinuousWorsted_Roughness_1024.jpg","seam_mean_abs_x":0.154,"seam_mean_abs_y":0.042},
-  "Height": {"source":"Fabric024_Displacement_2048.jpg","crop":[32,32,464,464],"output":"Assets/Materials/R41D_FeltDetail/Fabric024_R41D_ContinuousWorsted_Height_1024.png","seam_mean_abs_x":0.124,"seam_mean_abs_y":0.1}
+  "Color": {
+    "source": "Fabric024_Color_4096.jpg",
+    "crop": [
+      64,
+      64,
+      928,
+      928
+    ],
+    "output": "Assets/Materials/R41D_FeltDetail/Fabric024_R41D_ContinuousWorsted_Color_1024.jpg",
+    "seam_mean_abs_x": 0.362,
+    "seam_mean_abs_y": 0.163
+  },
+  "NormalGL": {
+    "source": "Fabric024_NormalGL_4096.jpg",
+    "crop": [
+      64,
+      64,
+      928,
+      928
+    ],
+    "output": "Assets/Materials/R41D_FeltDetail/Fabric024_R41D_ContinuousWorsted_NormalGL_1024.png",
+    "seam_mean_abs_x": 0.028,
+    "seam_mean_abs_y": 0.028
+  },
+  "Roughness": {
+    "source": "Fabric024_Roughness_4096.jpg",
+    "crop": [
+      64,
+      64,
+      928,
+      928
+    ],
+    "output": "Assets/Materials/R41D_FeltDetail/Fabric024_R41D_ContinuousWorsted_Roughness_1024.jpg",
+    "seam_mean_abs_x": 0.154,
+    "seam_mean_abs_y": 0.042
+  },
+  "Height": {
+    "source": "Fabric024_Displacement_2048.jpg",
+    "crop": [
+      32,
+      32,
+      464,
+      464
+    ],
+    "output": "Assets/Materials/R41D_FeltDetail/Fabric024_R41D_ContinuousWorsted_Height_1024.png",
+    "seam_mean_abs_x": 0.124,
+    "seam_mean_abs_y": 0.1
+  }
 }
