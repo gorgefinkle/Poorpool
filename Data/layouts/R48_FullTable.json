@@ -1,0 +1,142 @@
+{
+  "format": "PoolBoyLevel/R50",
+  "name": "R48 Original Table \u2014 exact reconstruction",
+  "source_table_reassembly": true,
+  "pieces": [
+    {
+      "id": "src_South_WestEnd_CornerPocket",
+      "asset_id": "PB48_South_WestEnd_CornerPocket",
+      "x_cm": -96.104,
+      "y_cm": -51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_South_WestStraight_LongRail",
+      "asset_id": "PB48_South_WestStraight_LongRail",
+      "x_cm": -51.0,
+      "y_cm": -51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_South_Center_SidePocket",
+      "asset_id": "PB48_South_Center_SidePocket",
+      "x_cm": 0.0,
+      "y_cm": -51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_South_EastStraight_LongRail",
+      "asset_id": "PB48_South_EastStraight_LongRail",
+      "x_cm": 51.0,
+      "y_cm": -51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_South_EastEnd_CornerPocket",
+      "asset_id": "PB48_South_EastEnd_CornerPocket",
+      "x_cm": 96.104,
+      "y_cm": -51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_Middle_WestEnd_EndRail",
+      "asset_id": "PB48_Middle_WestEnd_EndRail",
+      "x_cm": -96.104,
+      "y_cm": 0.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_Middle_WestStraight_FlatFelt",
+      "asset_id": "PB48_Middle_WestStraight_FlatFelt",
+      "x_cm": -51.0,
+      "y_cm": 0.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_Middle_Center_FlatFelt",
+      "asset_id": "PB48_Middle_Center_FlatFelt",
+      "x_cm": 0.0,
+      "y_cm": 0.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_Middle_EastStraight_FlatFelt",
+      "asset_id": "PB48_Middle_EastStraight_FlatFelt",
+      "x_cm": 51.0,
+      "y_cm": 0.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_Middle_EastEnd_EndRail",
+      "asset_id": "PB48_Middle_EastEnd_EndRail",
+      "x_cm": 96.104,
+      "y_cm": 0.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_North_WestEnd_CornerPocket",
+      "asset_id": "PB48_North_WestEnd_CornerPocket",
+      "x_cm": -96.104,
+      "y_cm": 51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_North_WestStraight_LongRail",
+      "asset_id": "PB48_North_WestStraight_LongRail",
+      "x_cm": -51.0,
+      "y_cm": 51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_North_Center_SidePocket",
+      "asset_id": "PB48_North_Center_SidePocket",
+      "x_cm": 0.0,
+      "y_cm": 51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_North_EastStraight_LongRail",
+      "asset_id": "PB48_North_EastStraight_LongRail",
+      "x_cm": 51.0,
+      "y_cm": 51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "src_North_EastEnd_CornerPocket",
+      "asset_id": "PB48_North_EastEnd_CornerPocket",
+      "x_cm": 96.104,
+      "y_cm": 51.258,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    }
+  ],
+  "links": [],
+  "start": {
+    "x_cm": -35.0,
+    "y_cm": 0.0,
+    "z_cm": 0.0,
+    "yaw_deg": 0.0
+  },
+  "metadata": {
+    "ue_origin_cm": [
+      0,
+      0,
+      0
+    ]
+  },
+  "goal_piece_id": null
+}

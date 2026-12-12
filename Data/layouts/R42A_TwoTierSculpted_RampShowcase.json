@@ -1,0 +1,357 @@
+{
+  "format": "PoolBoyLevel/R50",
+  "goal_piece_id": "perim_north_pocket",
+  "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+  "level_number": 1,
+  "links": [],
+  "name": "01 — High bridge approach",
+  "par": 5,
+  "perimeter_managed": true,
+  "pieces": [
+    {
+      "asset_id": "F01",
+      "edge_exits": {
+        "east": {
+          "width_cm": 68.0
+        }
+      },
+      "id": "floor",
+      "perimeter_managed": true,
+      "sculpt_strokes": [
+        {
+          "delta_cm": -22.0,
+          "mode": "lower",
+          "radius_cm": 55,
+          "x_cm": 52,
+          "y_cm": 24
+        },
+        {
+          "delta_cm": 16.0,
+          "mode": "raise",
+          "radius_cm": 44,
+          "x_cm": -70,
+          "y_cm": -10
+        },
+        {
+          "delta_cm": -11.0,
+          "mode": "lower",
+          "radius_cm": 34,
+          "x_cm": 77,
+          "y_cm": -35
+        }
+      ],
+      "size_cm": {
+        "length": 300.0,
+        "width": 170.0
+      },
+      "x_cm": 0.0,
+      "y_cm": 0.0,
+      "yaw_deg": 0.0,
+      "z_cm": 0.0
+    },
+    {
+      "asset_id": "F01",
+      "edge_exits": {
+        "west": {
+          "width_cm": 68.0
+        }
+      },
+      "id": "placed_1000",
+      "perimeter_managed": true,
+      "sculpt_strokes": [
+        {
+          "delta_cm": -12.0,
+          "mode": "lower",
+          "radius_cm": 37,
+          "x_cm": -35,
+          "y_cm": -15
+        }
+      ],
+      "size_cm": {
+        "length": 300.0,
+        "width": 170.0
+      },
+      "x_cm": 430.0,
+      "y_cm": 0.0,
+      "yaw_deg": 0.0,
+      "z_cm": 55.0
+    },
+    {
+      "asset_id": "R01",
+      "exit_from": "east",
+      "exit_to": "west",
+      "id": "placed_1001",
+      "platform_from": "floor",
+      "platform_to": "placed_1000",
+      "rise_cm": 55.0,
+      "size_cm": {
+        "length": 130.0,
+        "width": 58.0
+      },
+      "x_cm": 215.0,
+      "y_cm": 0.0,
+      "yaw_deg": 0.0,
+      "z_cm": 0.0
+    },
+    {
+      "id": "perim_sw",
+      "asset_id": "P01",
+      "x_cm": -150.0,
+      "y_cm": -85.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "perim_se",
+      "asset_id": "P01",
+      "x_cm": 150.0,
+      "y_cm": -85.0,
+      "z_cm": 0.0,
+      "yaw_deg": 90.0
+    },
+    {
+      "id": "perim_ne",
+      "asset_id": "P01",
+      "x_cm": 150.0,
+      "y_cm": 85.0,
+      "z_cm": 0.0,
+      "yaw_deg": -180.0
+    },
+    {
+      "id": "perim_nw",
+      "asset_id": "P01",
+      "x_cm": -150.0,
+      "y_cm": 85.0,
+      "z_cm": 0.0,
+      "yaw_deg": -90.0
+    },
+    {
+      "id": "perim_south_pocket",
+      "asset_id": "P02",
+      "x_cm": 0.0,
+      "y_cm": -85.0,
+      "z_cm": 0.0,
+      "yaw_deg": -180.0
+    },
+    {
+      "id": "perim_north_pocket",
+      "asset_id": "P02",
+      "x_cm": 0.0,
+      "y_cm": 85.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "perim_south_w",
+      "asset_id": "S01",
+      "x_cm": -77.94800000000001,
+      "y_cm": -85.0,
+      "z_cm": 0.0,
+      "yaw_deg": -180.0,
+      "size_cm": {
+        "length": 107.89600000000002
+      }
+    },
+    {
+      "id": "perim_south_e",
+      "asset_id": "S01",
+      "x_cm": 77.94800000000001,
+      "y_cm": -85.0,
+      "z_cm": 0.0,
+      "yaw_deg": -180.0,
+      "size_cm": {
+        "length": 107.89600000000002
+      }
+    },
+    {
+      "id": "perim_north_w",
+      "asset_id": "S01",
+      "x_cm": -77.94800000000001,
+      "y_cm": 85.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0,
+      "size_cm": {
+        "length": 107.89600000000002
+      }
+    },
+    {
+      "id": "perim_north_e",
+      "asset_id": "S01",
+      "x_cm": 77.94800000000001,
+      "y_cm": 85.0,
+      "z_cm": 0.0,
+      "yaw_deg": 0.0,
+      "size_cm": {
+        "length": 107.89600000000002
+      }
+    },
+    {
+      "id": "perim_west",
+      "asset_id": "S01",
+      "x_cm": -150.0,
+      "y_cm": 0.0,
+      "z_cm": 0.0,
+      "yaw_deg": 90.0,
+      "size_cm": {
+        "length": 137.484
+      }
+    },
+    {
+      "id": "perim_east_a",
+      "asset_id": "S01",
+      "x_cm": 150.0,
+      "y_cm": -51.371,
+      "z_cm": 0.0,
+      "yaw_deg": -90.0,
+      "size_cm": {
+        "length": 34.742000000000004
+      }
+    },
+    {
+      "id": "perim_east_b",
+      "asset_id": "S01",
+      "x_cm": 150.0,
+      "y_cm": 51.371,
+      "z_cm": 0.0,
+      "yaw_deg": -90.0,
+      "size_cm": {
+        "length": 34.742000000000004
+      }
+    },
+    {
+      "id": "floorrail_placed_1000_sw",
+      "asset_id": "P01",
+      "x_cm": 280.0,
+      "y_cm": -85.0,
+      "z_cm": 55.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "floorrail_placed_1000_se",
+      "asset_id": "P01",
+      "x_cm": 580.0,
+      "y_cm": -85.0,
+      "z_cm": 55.0,
+      "yaw_deg": 90.0
+    },
+    {
+      "id": "floorrail_placed_1000_ne",
+      "asset_id": "P01",
+      "x_cm": 580.0,
+      "y_cm": 85.0,
+      "z_cm": 55.0,
+      "yaw_deg": -180.0
+    },
+    {
+      "id": "floorrail_placed_1000_nw",
+      "asset_id": "P01",
+      "x_cm": 280.0,
+      "y_cm": 85.0,
+      "z_cm": 55.0,
+      "yaw_deg": -90.0
+    },
+    {
+      "id": "floorrail_placed_1000_south_pocket",
+      "asset_id": "P02",
+      "x_cm": 430.0,
+      "y_cm": -85.0,
+      "z_cm": 55.0,
+      "yaw_deg": -180.0
+    },
+    {
+      "id": "floorrail_placed_1000_north_pocket",
+      "asset_id": "P02",
+      "x_cm": 430.0,
+      "y_cm": 85.0,
+      "z_cm": 55.0,
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "floorrail_placed_1000_south_w",
+      "asset_id": "S01",
+      "x_cm": 352.052,
+      "y_cm": -85.0,
+      "z_cm": 55.0,
+      "yaw_deg": -180.0,
+      "size_cm": {
+        "length": 107.89600000000002
+      }
+    },
+    {
+      "id": "floorrail_placed_1000_south_e",
+      "asset_id": "S01",
+      "x_cm": 507.948,
+      "y_cm": -85.0,
+      "z_cm": 55.0,
+      "yaw_deg": -180.0,
+      "size_cm": {
+        "length": 107.89600000000002
+      }
+    },
+    {
+      "id": "floorrail_placed_1000_north_w",
+      "asset_id": "S01",
+      "x_cm": 352.052,
+      "y_cm": 85.0,
+      "z_cm": 55.0,
+      "yaw_deg": 0.0,
+      "size_cm": {
+        "length": 107.89600000000002
+      }
+    },
+    {
+      "id": "floorrail_placed_1000_north_e",
+      "asset_id": "S01",
+      "x_cm": 507.948,
+      "y_cm": 85.0,
+      "z_cm": 55.0,
+      "yaw_deg": 0.0,
+      "size_cm": {
+        "length": 107.89600000000002
+      }
+    },
+    {
+      "id": "floorrail_placed_1000_west_a",
+      "asset_id": "S01",
+      "x_cm": 280.0,
+      "y_cm": -51.371,
+      "z_cm": 55.0,
+      "yaw_deg": 90.0,
+      "size_cm": {
+        "length": 34.742000000000004
+      }
+    },
+    {
+      "id": "floorrail_placed_1000_west_b",
+      "asset_id": "S01",
+      "x_cm": 280.0,
+      "y_cm": 51.371,
+      "z_cm": 55.0,
+      "yaw_deg": 90.0,
+      "size_cm": {
+        "length": 34.742000000000004
+      }
+    },
+    {
+      "id": "floorrail_placed_1000_east",
+      "asset_id": "S01",
+      "x_cm": 580.0,
+      "y_cm": 0.0,
+      "z_cm": 55.0,
+      "yaw_deg": -90.0,
+      "size_cm": {
+        "length": 137.484
+      }
+    }
+  ],
+  "score_start": {
+    "x_cm": -55,
+    "y_cm": 0,
+    "z_cm": 10.1431336294648
+  },
+  "start": {
+    "x_cm": -100,
+    "y_cm": 0,
+    "z_cm": 3.0859418749828
+  }
+}

@@ -1,0 +1,3066 @@
+{
+  "format": "PoolgotCourse/v1",
+  "name": "Pool Boy — Championship 18",
+  "active_hole": 0,
+  "next_id": 1000,
+  "origin": "R41S modular runtime-authored 18-hole billiards course",
+  "holes": [
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "01 — Opening Break",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 300,
+            "width": 170
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -150.0,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 150.0,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 150.0,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -150.0,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -77.94800000000001,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 107.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 77.94800000000001,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 107.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -77.94800000000001,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 107.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 77.94800000000001,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 107.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -150.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 137.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 150.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 137.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -81.0,
+        "y_cm": -37.4,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 3.0,
+        "y_cm": 3.4,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_north_pocket",
+      "par": 3,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 1
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "02 — North Rail",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 320,
+            "width": 170
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -160.0,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 160.0,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 160.0,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -160.0,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -82.94800000000001,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 117.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 82.94800000000001,
+          "y_cm": -85.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 117.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -82.94800000000001,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 117.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 82.94800000000001,
+          "y_cm": 85.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 117.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -160.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 137.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 160.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 137.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -72.0,
+        "y_cm": -37.4,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 14.4,
+        "y_cm": 10.2,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_se",
+      "par": 3,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 2
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "03 — Corner Run",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 350,
+            "width": 185
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -175.0,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 175.0,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 175.0,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -175.0,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -90.44800000000001,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 132.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 90.44800000000001,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 132.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -90.44800000000001,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 132.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 90.44800000000001,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 132.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -175.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 152.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 175.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 152.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -63.0,
+        "y_cm": -40.7,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 28.0,
+        "y_cm": 18.5,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_nw",
+      "par": 3,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 3
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "04 — Crossbank",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 310,
+            "width": 165
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": -49.6,
+          "y_cm": -29.7,
+          "z_cm": 0,
+          "yaw_deg": -35.0,
+          "size_cm": {
+            "length": 53.0
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -155.0,
+          "y_cm": -82.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 155.0,
+          "y_cm": -82.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 155.0,
+          "y_cm": 82.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -155.0,
+          "y_cm": 82.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -82.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 82.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -80.44800000000001,
+          "y_cm": -82.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 112.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 80.44800000000001,
+          "y_cm": -82.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 112.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -80.44800000000001,
+          "y_cm": 82.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 112.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 80.44800000000001,
+          "y_cm": 82.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 112.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -155.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 132.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 155.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 132.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -83.7,
+        "y_cm": -24.75,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 35.65,
+        "y_cm": 3.3,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_south_pocket",
+      "par": 4,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 4
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "05 — Side Pocket",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 365,
+            "width": 180
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": 51.1,
+          "y_cm": 37.8,
+          "z_cm": 0,
+          "yaw_deg": 25.0,
+          "size_cm": {
+            "length": 32.0
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -182.5,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 182.5,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 182.5,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -182.5,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -94.19800000000001,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 140.39600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 94.19800000000001,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 140.39600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -94.19800000000001,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 140.39600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 94.19800000000001,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 140.39600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -182.5,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 147.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 182.5,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 147.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -82.125,
+        "y_cm": -27.0,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 3.65,
+        "y_cm": 10.8,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_ne",
+      "par": 4,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 5
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "06 — Return Bank",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 340,
+            "width": 160
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": -54.4,
+          "y_cm": -28.799999999999997,
+          "z_cm": 0,
+          "yaw_deg": -35.0,
+          "size_cm": {
+            "length": 39.0
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -170.0,
+          "y_cm": -80.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 170.0,
+          "y_cm": -80.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 170.0,
+          "y_cm": 80.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -170.0,
+          "y_cm": 80.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -80.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 80.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -87.94800000000001,
+          "y_cm": -80.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 87.94800000000001,
+          "y_cm": -80.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -87.94800000000001,
+          "y_cm": 80.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 87.94800000000001,
+          "y_cm": 80.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -170.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 127.48400000000001
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 170.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 127.48400000000001
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -61.2,
+        "y_cm": -24.0,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 15.3,
+        "y_cm": 16.0,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_sw",
+      "par": 4,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 6
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "07 — Long Angle",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 375,
+            "width": 200
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": 52.50000000000001,
+          "y_cm": 42.0,
+          "z_cm": 0,
+          "yaw_deg": 25.0,
+          "size_cm": {
+            "length": 46.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 60.0,
+          "y_cm": -44.0,
+          "z_cm": 0,
+          "yaw_deg": -22.0,
+          "size_cm": {
+            "length": 27.0
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -187.5,
+          "y_cm": -100.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 187.5,
+          "y_cm": -100.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 187.5,
+          "y_cm": 100.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -187.5,
+          "y_cm": 100.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -100.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 100.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -96.69800000000001,
+          "y_cm": -100.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 145.39600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 96.69800000000001,
+          "y_cm": -100.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 145.39600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -96.69800000000001,
+          "y_cm": 100.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 145.39600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 96.69800000000001,
+          "y_cm": 100.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 145.39600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -187.5,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 167.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 187.5,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 167.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -101.25,
+        "y_cm": -16.0,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 30.0,
+        "y_cm": 4.0,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_north_pocket",
+      "par": 4,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 7
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "08 — Rail Split",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 410,
+            "width": 190
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": -65.6,
+          "y_cm": -34.199999999999996,
+          "z_cm": 0,
+          "yaw_deg": -35.0,
+          "size_cm": {
+            "length": 53.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 65.6,
+          "y_cm": -41.8,
+          "z_cm": 0,
+          "yaw_deg": -6.0,
+          "size_cm": {
+            "length": 35.0
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -205.0,
+          "y_cm": -95.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 205.0,
+          "y_cm": -95.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 205.0,
+          "y_cm": 95.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -205.0,
+          "y_cm": 95.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -95.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 95.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -105.44800000000001,
+          "y_cm": -95.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 162.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 105.44800000000001,
+          "y_cm": -95.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 162.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -105.44800000000001,
+          "y_cm": 95.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 162.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 105.44800000000001,
+          "y_cm": 95.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 162.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -205.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 157.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 205.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 157.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -92.25,
+        "y_cm": -15.2,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 47.15,
+        "y_cm": 11.4,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_se",
+      "par": 4,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 8
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "09 — Cross Cut",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 360,
+            "width": 195
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": 50.400000000000006,
+          "y_cm": 40.949999999999996,
+          "z_cm": 0,
+          "yaw_deg": 25.0,
+          "size_cm": {
+            "length": 32.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 57.6,
+          "y_cm": -42.9,
+          "z_cm": 0,
+          "yaw_deg": 10.0,
+          "size_cm": {
+            "length": 43.0
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -180.0,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 180.0,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 180.0,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -180.0,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -92.94800000000001,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 137.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 92.94800000000001,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 137.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -92.94800000000001,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 137.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 92.94800000000001,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 137.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -180.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 162.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 180.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 162.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -64.8,
+        "y_cm": -15.6,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 3.6,
+        "y_cm": 19.5,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_nw",
+      "par": 4,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 9
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "10 — Double Cushion",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 340,
+            "width": 175
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": -54.4,
+          "y_cm": -31.5,
+          "z_cm": 0,
+          "yaw_deg": -35.0,
+          "size_cm": {
+            "length": 39.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 54.4,
+          "y_cm": -38.5,
+          "z_cm": 0,
+          "yaw_deg": -22.0,
+          "size_cm": {
+            "length": 27.0
+          }
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -170.0,
+          "y_cm": -87.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 170.0,
+          "y_cm": -87.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 170.0,
+          "y_cm": 87.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -170.0,
+          "y_cm": 87.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -87.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 87.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -87.94800000000001,
+          "y_cm": -87.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 87.94800000000001,
+          "y_cm": -87.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -87.94800000000001,
+          "y_cm": 87.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 87.94800000000001,
+          "y_cm": 87.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -170.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 142.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 170.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 142.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -91.8,
+        "y_cm": -38.5,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 15.3,
+        "y_cm": 3.5,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_south_pocket",
+      "par": 4,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 10
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "11 — Offset Rails",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 420,
+            "width": 205
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": 58.800000000000004,
+          "y_cm": 43.05,
+          "z_cm": 0,
+          "yaw_deg": 25.0,
+          "size_cm": {
+            "length": 46.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 67.2,
+          "y_cm": -45.1,
+          "z_cm": 0,
+          "yaw_deg": -6.0,
+          "size_cm": {
+            "length": 35.0
+          }
+        },
+        {
+          "id": "bend_feature",
+          "asset_id": "iC01",
+          "x_cm": 37.8,
+          "y_cm": 22.55,
+          "z_cm": 0,
+          "yaw_deg": 180.0
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -210.0,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 210.0,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 210.0,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -210.0,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -107.94800000000001,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 167.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 107.94800000000001,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 167.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -107.94800000000001,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 167.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 107.94800000000001,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 167.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -210.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 172.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 210.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 172.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -94.5,
+        "y_cm": -45.1,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 33.6,
+        "y_cm": 12.3,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_ne",
+      "par": 5,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 11
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "12 — Tight Turn",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 390,
+            "width": 195
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": -62.4,
+          "y_cm": -35.1,
+          "z_cm": 0,
+          "yaw_deg": -35.0,
+          "size_cm": {
+            "length": 53.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 62.4,
+          "y_cm": -42.9,
+          "z_cm": 0,
+          "yaw_deg": 10.0,
+          "size_cm": {
+            "length": 43.0
+          }
+        },
+        {
+          "id": "bend_feature",
+          "asset_id": "oC01",
+          "x_cm": 35.1,
+          "y_cm": 21.45,
+          "z_cm": 0,
+          "yaw_deg": 270.0
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -195.0,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 195.0,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 195.0,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -195.0,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -100.44800000000001,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 152.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 100.44800000000001,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 152.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -100.44800000000001,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 152.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 100.44800000000001,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 152.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -195.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 162.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 195.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 162.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -70.2,
+        "y_cm": -42.9,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 44.85,
+        "y_cm": 19.5,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_sw",
+      "par": 5,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 12
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "13 — Nested Corner",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 340,
+            "width": 180
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": 47.6,
+          "y_cm": 37.8,
+          "z_cm": 0,
+          "yaw_deg": 25.0,
+          "size_cm": {
+            "length": 32.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 54.4,
+          "y_cm": -39.6,
+          "z_cm": 0,
+          "yaw_deg": -22.0,
+          "size_cm": {
+            "length": 27.0
+          }
+        },
+        {
+          "id": "bend_feature",
+          "asset_id": "iC01",
+          "x_cm": 30.599999999999998,
+          "y_cm": 19.8,
+          "z_cm": 0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -170.0,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 170.0,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 170.0,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -170.0,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -87.94800000000001,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 87.94800000000001,
+          "y_cm": -90.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -87.94800000000001,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 87.94800000000001,
+          "y_cm": 90.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 127.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -170.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 147.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 170.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 147.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -91.8,
+        "y_cm": -27.0,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 3.4,
+        "y_cm": 3.6,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_north_pocket",
+      "par": 5,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 13
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "14 — Bank Gallery",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 425,
+            "width": 205
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": -68.0,
+          "y_cm": -36.9,
+          "z_cm": 0,
+          "yaw_deg": -35.0,
+          "size_cm": {
+            "length": 39.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 68.0,
+          "y_cm": -45.1,
+          "z_cm": 0,
+          "yaw_deg": -6.0,
+          "size_cm": {
+            "length": 35.0
+          }
+        },
+        {
+          "id": "bend_feature",
+          "asset_id": "oC01",
+          "x_cm": 38.25,
+          "y_cm": 22.55,
+          "z_cm": 0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -212.5,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 212.5,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 212.5,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -212.5,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -109.19800000000001,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 170.39600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 109.19800000000001,
+          "y_cm": -102.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 170.39600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -109.19800000000001,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 170.39600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 109.19800000000001,
+          "y_cm": 102.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 170.39600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -212.5,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 172.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 212.5,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 172.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -95.625,
+        "y_cm": -30.75,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 19.125,
+        "y_cm": 12.3,
+        "z_cm": 0
+      },
+      "goal_piece_id": "perim_se",
+      "par": 5,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 14
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "15 — Split Approach",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 405,
+            "width": 195
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": 56.7,
+          "y_cm": 40.949999999999996,
+          "z_cm": 0,
+          "yaw_deg": 25.0,
+          "size_cm": {
+            "length": 46.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 64.8,
+          "y_cm": -42.9,
+          "z_cm": 0,
+          "yaw_deg": 10.0,
+          "size_cm": {
+            "length": 43.0
+          }
+        },
+        {
+          "id": "bend_feature",
+          "asset_id": "iC01",
+          "x_cm": 36.449999999999996,
+          "y_cm": 21.45,
+          "z_cm": 0,
+          "yaw_deg": 180.0
+        },
+        {
+          "id": "inside_corner_goal",
+          "asset_id": "iP01",
+          "x_cm": 97.2,
+          "y_cm": 48.75,
+          "z_cm": 0,
+          "yaw_deg": 180.0
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -202.5,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 202.5,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 202.5,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -202.5,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -104.19800000000001,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 160.39600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 104.19800000000001,
+          "y_cm": -97.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 160.39600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -104.19800000000001,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 160.39600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 104.19800000000001,
+          "y_cm": 97.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 160.39600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -202.5,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 162.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 202.5,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 162.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -72.9,
+        "y_cm": -29.25,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 32.4,
+        "y_cm": 19.5,
+        "z_cm": 0
+      },
+      "goal_piece_id": "inside_corner_goal",
+      "par": 5,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 15
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "16 — Inner Receiver",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 370,
+            "width": 185
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": -59.2,
+          "y_cm": -33.3,
+          "z_cm": 0,
+          "yaw_deg": -35.0,
+          "size_cm": {
+            "length": 53.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 59.2,
+          "y_cm": -40.7,
+          "z_cm": 0,
+          "yaw_deg": -22.0,
+          "size_cm": {
+            "length": 27.0
+          }
+        },
+        {
+          "id": "bend_feature",
+          "asset_id": "oC01",
+          "x_cm": 33.3,
+          "y_cm": 20.35,
+          "z_cm": 0,
+          "yaw_deg": 270.0
+        },
+        {
+          "id": "inside_corner_goal",
+          "asset_id": "iP01",
+          "x_cm": 88.8,
+          "y_cm": 46.25,
+          "z_cm": 0,
+          "yaw_deg": 180.0
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -185.0,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 185.0,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 185.0,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -185.0,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -95.44800000000001,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 142.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 95.44800000000001,
+          "y_cm": -92.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 142.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -95.44800000000001,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 142.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 95.44800000000001,
+          "y_cm": 92.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 142.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -185.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 152.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 185.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 152.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -99.9,
+        "y_cm": -14.8,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 42.55,
+        "y_cm": 3.7,
+        "z_cm": 0
+      },
+      "goal_piece_id": "inside_corner_goal",
+      "par": 5,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 16
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "17 — Final Approach",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 440,
+            "width": 210
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": 61.60000000000001,
+          "y_cm": 44.1,
+          "z_cm": 0,
+          "yaw_deg": 25.0,
+          "size_cm": {
+            "length": 32.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 70.4,
+          "y_cm": -46.2,
+          "z_cm": 0,
+          "yaw_deg": -6.0,
+          "size_cm": {
+            "length": 35.0
+          }
+        },
+        {
+          "id": "bend_feature",
+          "asset_id": "iC01",
+          "x_cm": 39.6,
+          "y_cm": 23.1,
+          "z_cm": 0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "inside_corner_goal",
+          "asset_id": "iP01",
+          "x_cm": 105.6,
+          "y_cm": 52.5,
+          "z_cm": 0,
+          "yaw_deg": 180.0
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -220.0,
+          "y_cm": -105.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 220.0,
+          "y_cm": -105.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 220.0,
+          "y_cm": 105.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -220.0,
+          "y_cm": 105.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -105.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 105.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -112.94800000000001,
+          "y_cm": -105.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 177.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 112.94800000000001,
+          "y_cm": -105.0,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 177.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -112.94800000000001,
+          "y_cm": 105.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 177.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 112.94800000000001,
+          "y_cm": 105.0,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 177.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -220.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 177.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 220.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 177.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -99.0,
+        "y_cm": -16.8,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 4.4,
+        "y_cm": 12.6,
+        "z_cm": 0
+      },
+      "goal_piece_id": "inside_corner_goal",
+      "par": 5,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 17
+    },
+    {
+      "format": "PoolBoyLevel/R50",
+      "name": "18 — The Championship",
+      "pieces": [
+        {
+          "id": "floor",
+          "asset_id": "F01",
+          "x_cm": 0.0,
+          "y_cm": 0.0,
+          "z_cm": 0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 450,
+            "width": 215
+          }
+        },
+        {
+          "id": "bank_a",
+          "asset_id": "S01",
+          "x_cm": -72.0,
+          "y_cm": -38.699999999999996,
+          "z_cm": 0,
+          "yaw_deg": -35.0,
+          "size_cm": {
+            "length": 39.0
+          }
+        },
+        {
+          "id": "bank_b",
+          "asset_id": "S01",
+          "x_cm": 72.0,
+          "y_cm": -47.3,
+          "z_cm": 0,
+          "yaw_deg": 10.0,
+          "size_cm": {
+            "length": 43.0
+          }
+        },
+        {
+          "id": "bend_feature",
+          "asset_id": "oC01",
+          "x_cm": 40.5,
+          "y_cm": 23.65,
+          "z_cm": 0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "inside_corner_goal",
+          "asset_id": "iP01",
+          "x_cm": 108.0,
+          "y_cm": 53.75,
+          "z_cm": 0,
+          "yaw_deg": 180.0
+        },
+        {
+          "id": "perim_sw",
+          "asset_id": "P01",
+          "x_cm": -225.0,
+          "y_cm": -107.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_se",
+          "asset_id": "P01",
+          "x_cm": 225.0,
+          "y_cm": -107.5,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0
+        },
+        {
+          "id": "perim_ne",
+          "asset_id": "P01",
+          "x_cm": 225.0,
+          "y_cm": 107.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_nw",
+          "asset_id": "P01",
+          "x_cm": -225.0,
+          "y_cm": 107.5,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0
+        },
+        {
+          "id": "perim_south_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": -107.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0
+        },
+        {
+          "id": "perim_north_pocket",
+          "asset_id": "P02",
+          "x_cm": 0.0,
+          "y_cm": 107.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0
+        },
+        {
+          "id": "perim_south_w",
+          "asset_id": "S01",
+          "x_cm": -115.44800000000001,
+          "y_cm": -107.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 182.89600000000002
+          }
+        },
+        {
+          "id": "perim_south_e",
+          "asset_id": "S01",
+          "x_cm": 115.44800000000001,
+          "y_cm": -107.5,
+          "z_cm": 0.0,
+          "yaw_deg": -180.0,
+          "size_cm": {
+            "length": 182.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_w",
+          "asset_id": "S01",
+          "x_cm": -115.44800000000001,
+          "y_cm": 107.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 182.89600000000002
+          }
+        },
+        {
+          "id": "perim_north_e",
+          "asset_id": "S01",
+          "x_cm": 115.44800000000001,
+          "y_cm": 107.5,
+          "z_cm": 0.0,
+          "yaw_deg": 0.0,
+          "size_cm": {
+            "length": 182.89600000000002
+          }
+        },
+        {
+          "id": "perim_west",
+          "asset_id": "S01",
+          "x_cm": -225.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": 90.0,
+          "size_cm": {
+            "length": 182.484
+          }
+        },
+        {
+          "id": "perim_east",
+          "asset_id": "S01",
+          "x_cm": 225.0,
+          "y_cm": 0.0,
+          "z_cm": 0.0,
+          "yaw_deg": -90.0,
+          "size_cm": {
+            "length": 182.484
+          }
+        }
+      ],
+      "links": [],
+      "start": {
+        "x_cm": -81.0,
+        "y_cm": -17.2,
+        "z_cm": 0
+      },
+      "score_start": {
+        "x_cm": 20.25,
+        "y_cm": 21.5,
+        "z_cm": 0
+      },
+      "goal_piece_id": "inside_corner_goal",
+      "par": 5,
+      "perimeter_managed": true,
+      "kit_version": "R42B_original_R48_R49_mesh_and_sockets",
+      "level_number": 18
+    }
+  ]
+}
