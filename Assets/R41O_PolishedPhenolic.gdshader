@@ -22,8 +22,10 @@ void fragment() {
     vec3 n = normalize(local_p);
     vec3 view_ray = normalize(local_eye-local_p);
     float grazing = pow(1.0-clamp(dot(n,view_ray),0.0,1.0),2.5);
+    // Ultra-subtle red pigment optical density, not a noisy cloth-like color map.
     float pigment = (finish.g-0.5)*0.075;
     ALBEDO = resin_red * (1.0+pigment) * (1.0-bulk_absorption*grazing);
+    // Fine, band-limited variable polish changes only reflection width.
     ROUGHNESS = clamp(base_roughness + (finish.r-0.5)*0.029 + finish.b*0.005,0.044,0.080);
     NORMAL_MAP = texture(finish_normal, UV).rgb;
     NORMAL_MAP_DEPTH = polish_normal_strength;
@@ -32,6 +34,10 @@ void fragment() {
     CLEARCOAT_ROUGHNESS = clamp(clear_roughness + (finish.r-0.5)*0.014, 0.031, 0.058);
     METALLIC = 0.0;
 }
+
+// Calibrated indoor direct-light response: the real BRDF is used for sky and
+// reflection sources; tiny bar point lights are kept below clipping level.
+// This is not a camera-facing emission/reflection or an alpha workaround.
 void light() {
     float nl = max(dot(NORMAL, LIGHT), 0.0);
     DIFFUSE_LIGHT += ALBEDO * LIGHT_COLOR * ATTENUATION * nl;
@@ -41,5 +47,6 @@ void light() {
     float fresnel = 0.04 + 0.96 * pow(1.0-ndv, 5.0);
     float near_spec = pow(nh, 280.0) * 0.072;
     float broad_spec = pow(nh, 92.0) * 0.018;
-    SPECULAR_LIGHT += LIGHT_COLOR * ATTENUATION * nl * (near_spec + broad_spec) * (0.75 + 0.25 * fresnel);
+    SPECULAR_LIGHT += LIGHT_COLOR * ATTENUATION * nl *
+                      (near_spec + broad_spec) * (0.75 + 0.25 * fresnel);
 }
