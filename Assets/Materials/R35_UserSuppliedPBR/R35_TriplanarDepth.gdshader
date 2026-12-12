@@ -35,6 +35,8 @@ void fragment() {
 	vec2 uvx = vec2(p.z * sign(n.x), p.y);
 	vec2 uvy = vec2(p.x * sign(n.y), p.z);
 	vec2 uvz = vec2(p.x * -sign(n.z), p.y);
+	// One conservative view-dependent offset per plane. Unlike native
+	// StandardMaterial3D height, this works with triplanar texturing.
 	float hx = texture(height_tex,uvx).r - 0.5;
 	float hy = texture(height_tex,uvy).r - 0.5;
 	float hz = texture(height_tex,uvz).r - 0.5;
