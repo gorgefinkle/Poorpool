@@ -12,14 +12,14 @@ This branch is a staging branch for assets extracted from the user's `r52.zip` s
 
 ## Current staging inventory
 
-- 118 files under `Assets/`, totaling 169,510 bytes, currently present in the branch.
+- 119 files under `Assets/`, totaling 171,721 bytes, currently present in the branch.
 - This is only a small fraction of the 500 non-cache project files in R52.
 - The inventory is mostly import metadata and small source/descriptor files; it is not a complete asset import.
 
 ## Old Bar environment
 
 - The 68 Godot import sidecars (`old_bar_0.png.import` through `old_bar_67.png.import`) are present.
-- Exact-hash-verified raw PNG payloads transferred: `old_bar_3.png`, `old_bar_39.png`, `old_bar_46.png`, `old_bar_58.png`, and `old_bar_67.png`.
+- Exact-hash-verified raw PNG payloads transferred: `old_bar_3.png`, `old_bar_39.png`, `old_bar_46.png`, `old_bar_58.png`, `old_bar_64.png`, and `old_bar_67.png`.
 - The original `old_bar.glb` (7,922,984 bytes in R52) is not yet transferred. Its import sidecar is present, but does not replace the GLB.
 - The other embedded PNG payloads still need transfer and hash verification.
 
