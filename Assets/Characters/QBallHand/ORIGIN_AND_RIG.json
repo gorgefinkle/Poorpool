@@ -1,7 +1,29 @@
 {
   "source_file": "hand-in-ball.html / 24-rigged_hand_x3d.zip",
-  "bone_names": ["forearm","wrist","index1","index2","index3","middle1","middle2","middle3","ring1","ring2","ring3","pinky1","pinky2","pinky3","thumb1","thumb2","thumb3"],
-  "origin": [0.7649999856948853,1.4474999904632568,-0.13500000536441803],
+  "bone_names": [
+    "forearm",
+    "wrist",
+    "index1",
+    "index2",
+    "index3",
+    "middle1",
+    "middle2",
+    "middle3",
+    "ring1",
+    "ring2",
+    "ring3",
+    "pinky1",
+    "pinky2",
+    "pinky3",
+    "thumb1",
+    "thumb2",
+    "thumb3"
+  ],
+  "origin": [
+    0.7649999856948853,
+    1.4474999904632568,
+    -0.13500000536441803
+  ],
   "rest_max_m": 0.14452198147773743,
   "vertex_count": 2091,
   "triangle_count": 1054
